@@ -1,0 +1,6 @@
+{
+  "name": "VTS Bóveda",
+  "description": "Archivo inteligente de videos por tema con clasificación IA, limpieza manual por tamaño y duración, estudio local con marca de agua VTS, diseño y ofuscación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

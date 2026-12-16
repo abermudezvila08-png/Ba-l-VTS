@@ -1,0 +1,79 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private user workspace configuration and preferences for VTS Bóveda.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "canvaCoupled": { "type": "boolean" },
+        "proActive": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "canvaCoupled", "proActive", "createdAt", "updatedAt"]
+    },
+    "ArchiveEntry": {
+      "title": "ArchiveEntry",
+      "description": "Metadata for an archived video or media reference owned by a user.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "topic": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "subtopic": { "type": "string", "maxLength": 120 },
+        "summary": { "type": "string", "maxLength": 1200 },
+        "tags": { "type": "string" },
+        "sourceUrl": { "type": "string", "maxLength": 1000 },
+        "localRef": { "type": "string", "maxLength": 500 },
+        "platformLabel": { "type": "string", "maxLength": 100 },
+        "durationSec": { "type": "integer" },
+        "metadataSizeBytes": { "type": "integer" },
+        "blobSizeBytes": { "type": "integer" },
+        "hasLocalBlob": { "type": "boolean" },
+        "mimeType": { "type": "string", "maxLength": 100 },
+        "thumbnailUrl": { "type": "string", "maxLength": 200000 },
+        "vtsStamped": { "type": "boolean" },
+        "vtsSignature": { "type": "string", "maxLength": 120 },
+        "obfuscatedPayload": { "type": "string", "maxLength": 4000 },
+        "obfuscationMode": {
+          "type": "string",
+          "enum": ["none", "tile-scramble", "anti-ai-lattice", "hybrid"]
+        },
+        "obfuscationKeyHint": { "type": "string", "maxLength": 60 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "title",
+        "topic",
+        "subtopic",
+        "summary",
+        "tags",
+        "platformLabel",
+        "durationSec",
+        "metadataSizeBytes",
+        "blobSizeBytes",
+        "hasLocalBlob",
+        "vtsStamped",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user settings, Canva coupling option, and Pro status."
+    },
+    "/users/{userId}/archives/{archiveId}": {
+      "schema": { "$ref": "#/entities/ArchiveEntry" },
+      "description": "Per-user archived video catalog entries."
+    }
+  }
+}
