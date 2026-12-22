@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440">
+  <defs>
+    <radialGradient id="g1" cx="12%" cy="115%" r="70%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="95%" cy="-15%" r="75%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7a1a"/>
+      <stop offset="50%" stop-color="#f0b429"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="440" fill="#0b0b10"/>
+  <rect width="1600" height="440" fill="url(#g1)"/>
+  <rect width="1600" height="440" fill="url(#g2)"/>
+  <circle cx="800" cy="330" r="260" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+  <circle cx="800" cy="330" r="360" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+  <rect x="26" y="26" width="1548" height="388" fill="none" stroke="#f0b429" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="800" y="120" text-anchor="middle" font-family="system-ui,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" letter-spacing="14" fill="#f0b429">VERBUM TECH SOLUTION</text>
+  <text x="800" y="252" text-anchor="middle" font-family="system-ui,Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="100" fill="#f0ebe3">Ba L VTS</text>
+  <rect x="690" y="292" width="220" height="6" rx="3" fill="url(#bar)"/>
+  <text x="800" y="366" text-anchor="middle" font-family="system-ui,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#9a948c">ecosistema vts · hecho en cuba</text>
+</svg>
