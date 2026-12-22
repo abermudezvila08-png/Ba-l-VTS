@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <rect x="1" y="1" width="1198" height="148" rx="22" fill="#12101c" stroke="#2a2640" stroke-width="2"/>
+  <rect x="4" y="4" width="1192" height="142" rx="19" fill="none" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="3"/>
+<rect x="90" y="26" width="220" height="60" rx="14" fill="#0b0b10" stroke="#2a2640" stroke-width="2"/>
+<text x="200" y="122" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="24" fill="#9a948c">Obsidiana · #0b0b10</text>
+<rect x="350" y="26" width="220" height="60" rx="14" fill="#ff7a1a"/>
+<text x="460" y="122" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="24" fill="#9a948c">Naranja · #ff7a1a</text>
+<rect x="610" y="26" width="220" height="60" rx="14" fill="#f0b429"/>
+<text x="720" y="122" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="24" fill="#9a948c">Oro · #f0b429</text>
+<rect x="870" y="26" width="220" height="60" rx="14" fill="#8b5cf6"/>
+<text x="980" y="122" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="24" fill="#9a948c">Morado · #8b5cf6</text>
+</svg>
